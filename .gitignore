@@ -1,0 +1,6 @@
+/node_modules/
+# Decompiled game code (EA's). Regenerate locally, never commit.
+/decompiled/
+__pycache__/
+*.pyc
+*.ts4script

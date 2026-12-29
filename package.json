@@ -1,0 +1,23 @@
+{
+  "name": "dr_pet_needs",
+  "version": "1.0.0",
+  "description": "The Sims 4 script mod that refills pet needs",
+  "private": true,
+  "watch": {
+    "copytosims": {
+      "patterns": ["src"],
+      "extensions": "py"
+    }
+  },
+  "scripts": {
+    "copytosims": "node ./utils/CopyToSims.js",
+    "watch": "npm-watch"
+  },
+  "author": "dirtyredz",
+  "license": "MIT",
+  "dependencies": {
+    "npm-watch": "^0.6.0",
+    "recursive-copy": "^2.0.10",
+    "rimraf": "^2.6.3"
+  }
+}
